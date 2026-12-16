@@ -14,8 +14,10 @@ A GPS BPSK modulator would need to be created to test chips, but the actual code
 
 I think it would be a good idea to use the FPGA as a digital front-end to a host-computer, where the host-computer is producing the test cases and sending the parameters to the FPGA.
 
+```
 +---------------+                      +------------+                 +------------+
 |               | --TEST PARAMETERS--> |            | --GPS SIGNAL--> |            |
 | HOST COMPUTER |                      |    FPGA    |                 | GPS MODULE |
 |               | <-----PASS/FAIL----- |            | <---POSITION--- |            |
 +---------------+                      +------------+                 +------------+
+```
